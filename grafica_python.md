@@ -273,6 +273,6 @@ El script:
 
 ---
 
-📄 **Autor:** Tu nombre aquí  
+📄 **Autor:** Zoivett Aponte
 📆 **Fecha:** 2025  
 🔗 **Licencia:** MIT
